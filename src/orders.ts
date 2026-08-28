@@ -23,3 +23,6 @@ export const CHANGE_10 = 10;
 
 // change 14
 export const CHANGE_14 = 14;
+
+// change 18
+export const CHANGE_18 = 18;
