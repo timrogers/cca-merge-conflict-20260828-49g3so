@@ -11,3 +11,6 @@ export function createOrder(id: string, items: string[]): Order {
 export function cancelOrder(order: Order): Order {
   return { ...order, status: "cancelled" };
 }
+
+// change 2
+export const CHANGE_2 = 2;
