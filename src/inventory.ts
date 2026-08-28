@@ -199,3 +199,6 @@ export const CHANGE_252 = 252;
 
 // change 256
 export const CHANGE_256 = 256;
+
+// change 260
+export const CHANGE_260 = 260;
