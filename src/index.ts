@@ -1,4 +1,5 @@
 // Entry point for the orders service.
+export { formatCurrency } from "./utils/format.js";
 import { createOrder, cancelOrder } from "./orders.js";
 import { priceOrder } from "./pricing.js";
 import { checkStock } from "./inventory.js";
