@@ -164,3 +164,6 @@ export const CHANGE_198 = 198;
 
 // change 202
 export const CHANGE_202 = 202;
+
+// change 206
+export const CHANGE_206 = 206;
