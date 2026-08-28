@@ -14,3 +14,6 @@ export function cancelOrder(order: Order): Order {
 
 // change 2
 export const CHANGE_2 = 2;
+
+// change 6
+export const CHANGE_6 = 6;
