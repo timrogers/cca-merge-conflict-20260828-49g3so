@@ -188,3 +188,6 @@ export const CHANGE_239 = 239;
 
 // change 243
 export const CHANGE_243 = 243;
+
+// change 247
+export const CHANGE_247 = 247;
