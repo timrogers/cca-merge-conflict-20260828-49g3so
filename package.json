@@ -1,0 +1,14 @@
+{
+  "name": "orders-service",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Order processing service",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --build",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

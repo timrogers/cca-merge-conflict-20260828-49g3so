@@ -1,0 +1,13 @@
+export interface Order {
+  id: string;
+  items: string[];
+  status: "open" | "cancelled";
+}
+
+export function createOrder(id: string, items: string[]): Order {
+  return { id, items, status: "open" };
+}
+
+export function cancelOrder(order: Order): Order {
+  return { ...order, status: "cancelled" };
+}

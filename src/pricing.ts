@@ -1,0 +1,7 @@
+export function priceOrder(items: string[]): number {
+  return items.length * 100;
+}
+
+export function applyDiscount(total: number, percent: number): number {
+  return Math.round(total * (1 - percent / 100));
+}
