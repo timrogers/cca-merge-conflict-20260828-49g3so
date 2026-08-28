@@ -4,3 +4,6 @@ export function log(message: string): void {
 
 // change 5
 export const CHANGE_5 = 5;
+
+// change 9
+export const CHANGE_9 = 9;
