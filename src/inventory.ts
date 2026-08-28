@@ -22,3 +22,6 @@ export const CHANGE_16 = 16;
 
 // change 20
 export const CHANGE_20 = 20;
+
+// change 24
+export const CHANGE_24 = 24;
