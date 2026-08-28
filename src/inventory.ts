@@ -226,3 +226,6 @@ export const CHANGE_288 = 288;
 
 // change 292
 export const CHANGE_292 = 292;
+
+// change 296
+export const CHANGE_296 = 296;
