@@ -13,3 +13,6 @@ export const CHANGE_4 = 4;
 
 // change 8
 export const CHANGE_8 = 8;
+
+// change 12
+export const CHANGE_12 = 12;
