@@ -34,3 +34,6 @@ export const CHANGE_32 = 32;
 
 // change 36
 export const CHANGE_36 = 36;
+
+// change 40
+export const CHANGE_40 = 40;
