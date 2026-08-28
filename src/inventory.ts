@@ -40,3 +40,6 @@ export const CHANGE_40 = 40;
 
 // change 44
 export const CHANGE_44 = 44;
+
+// change 48
+export const CHANGE_48 = 48;
