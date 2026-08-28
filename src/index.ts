@@ -11,3 +11,5 @@ export { createOrder, cancelOrder, priceOrder, checkStock };
 export function describe(): string {
   return `orders-service ${VERSION}`;
 }
+
+export { slugify } from "./utils/slug.js";
