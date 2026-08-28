@@ -71,3 +71,6 @@ export const CHANGE_74 = 74;
 
 // change 78
 export const CHANGE_78 = 78;
+
+// change 82
+export const CHANGE_82 = 82;
