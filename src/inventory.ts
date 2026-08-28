@@ -10,3 +10,6 @@ export function restock(sku: string, quantity: number): void {
 
 // change 4
 export const CHANGE_4 = 4;
+
+// change 8
+export const CHANGE_8 = 8;
