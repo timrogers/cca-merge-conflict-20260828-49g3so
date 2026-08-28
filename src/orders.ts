@@ -89,3 +89,6 @@ export const CHANGE_98 = 98;
 
 // change 102
 export const CHANGE_102 = 102;
+
+// change 106
+export const CHANGE_106 = 106;
