@@ -5,3 +5,6 @@ export function priceOrder(items: string[]): number {
 export function applyDiscount(total: number, percent: number): number {
   return Math.round(total * (1 - percent / 100));
 }
+
+// change 3
+export const CHANGE_3 = 3;
