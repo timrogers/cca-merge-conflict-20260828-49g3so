@@ -47,3 +47,6 @@ export const CHANGE_51 = 51;
 
 // change 55
 export const CHANGE_55 = 55;
+
+// change 59
+export const CHANGE_59 = 59;
