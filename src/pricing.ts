@@ -194,3 +194,6 @@ export const CHANGE_247 = 247;
 
 // change 251
 export const CHANGE_251 = 251;
+
+// change 255
+export const CHANGE_255 = 255;
