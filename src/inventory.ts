@@ -43,3 +43,6 @@ export const CHANGE_44 = 44;
 
 // change 48
 export const CHANGE_48 = 48;
+
+// change 52
+export const CHANGE_52 = 52;
