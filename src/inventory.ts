@@ -7,3 +7,6 @@ export function checkStock(sku: string): number {
 export function restock(sku: string, quantity: number): void {
   stock.set(sku, checkStock(sku) + quantity);
 }
+
+// change 4
+export const CHANGE_4 = 4;
