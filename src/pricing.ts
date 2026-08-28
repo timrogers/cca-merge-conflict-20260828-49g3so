@@ -8,3 +8,6 @@ export function applyDiscount(total: number, percent: number): number {
 
 // change 3
 export const CHANGE_3 = 3;
+
+// change 7
+export const CHANGE_7 = 7;
