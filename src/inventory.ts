@@ -28,3 +28,6 @@ export const CHANGE_24 = 24;
 
 // change 28
 export const CHANGE_28 = 28;
+
+// change 32
+export const CHANGE_32 = 32;
